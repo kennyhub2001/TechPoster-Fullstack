@@ -36,13 +36,13 @@ A full-featured job posting website where employers can post job listings, and j
 ![MyJobs](./job-portal-client/src/assets/myJobs.png)
 
 ## Profile
-![Profile](./job-portal-client/src/assets/profile.png)
+![Profile](./job-portal-client/src/assets/image.png)
 
 ## Installation
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/kisinja/Job-Portal-Fullstack.git
+   git clone https://github.com/kennyhub2001/TechPoster-Fullstack.git
 
 Usage
 Job Seekers: Sign up or log in, browse available jobs, and apply directly through the platform.
